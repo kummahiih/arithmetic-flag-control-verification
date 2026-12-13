@@ -20,3 +20,7 @@ This snapshot is a reproducibility anchor, not a claim that no newer research or
 ## Editorial candidate, 13 December 2026
 
 The corrected manuscript and LaTeX source are pinned to research commit `605ac16a22ec989e109cb3f214c3eb354cb14c8c` ([PR #263](https://github.com/kummahiih/python-lattice-filtration-equations/pull/263)). The companion carries the identical source blobs. The two verifier scripts and upstream recorded output are unchanged. GitHub Actions checks the source correspondence and replays both scripts. No publication or DOI is asserted.
+
+## certXiv reference correction, 13 December 2026
+
+The submission checker selected the containing book title for reference 6 instead of the chapter title. The revised Markdown and LaTeX emphasize the chapter title, preserving its DOI and arXiv identifier. The matching manuscript and separate BibTeX source are pinned to research commit `9db54e65410e2de24e2784f7fa8f580432d3d600` ([PR #264](https://github.com/kummahiih/python-lattice-filtration-equations/pull/264)). The mathematical body, renderer and verification scripts are unchanged. The updated PDF is built separately from the corrected source. This does not assert journal acceptance or successful certXiv parsing.
