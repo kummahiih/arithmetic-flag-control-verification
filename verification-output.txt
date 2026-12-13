@@ -5,3 +5,8 @@ Ambient table: 211 kernel HNFs, 804 ambient HNFs; 4 and 16 minima
 Index 8: kernel realizations 8 ambient realizations 80 ambient HNFs 11811
 A2/A3/A4 strict, cube ties, rank-four middle-grade instability
 PASS — independent finite checks; no general proof or novelty claim
+Inverse-coordinate identities and bounds: 425 checks
+Planar short vectors: all seven shear witnesses checked
+Rank normalization and strict equality boundary: checked
+PASS — supplementary finite review controls
+PASS — coordinate flag in Z^4: minimum index 24, 12 distinct HNFs

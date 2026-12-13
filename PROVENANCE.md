@@ -1,5 +1,11 @@
 # Provenance
 
+## Version 2
+
+See the [revision notes](REVISION.md) and [replay instructions](README.md). The two original scripts are unchanged from [v1](https://github.com/kummahiih/arithmetic-flag-control-verification/tree/589f36d36252afd15ab5a7e6391fae0ac1ea00bc). The [third check](verify_cubic_v2.py) verifies minimum index 24 and 12 distinct minimizers for the rank-four coordinate flag. The [recorded output](verification-output.txt) covers all three checks.
+
+## Historical v1 record
+
 The research repository is [kummahiih/python-lattice-filtration-equations](https://github.com/kummahiih/python-lattice-filtration-equations).
 
 | Item | Identifier |

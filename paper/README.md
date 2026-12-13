@@ -1,4 +1,7 @@
-# Manuscript and reproducibility — 13 December 2026
+# Version 1 manuscript archive
+
+For version 2 use the [PDF](../arithmetic-flag-control-v2.pdf), [LaTeX](../arithmetic-flag-control-v2.tex), [BibTeX](../references-v2.bib) and [replay instructions](../README.md) at the repository root. The sources and renderer in this directory belong to v1 only.
+
 
 **Author:** Pauli Rikula, independent researcher. Archived manuscript: [DOI 10.5281/zenodo.25157487](https://doi.org/10.5281/zenodo.25157487) · [Zenodo record and downloadable bundle](https://zenodo.org/records/25157487). No journal acceptance or independent referee endorsement is asserted.
 
@@ -24,5 +27,3 @@ pdflatex -interaction=nonstopmode -halt-on-error arithmetic-flag-control.tex
 ```
 
 The LaTeX source is the exact source used for the submission candidate. PDF bytes may vary with the TeX distribution and build timestamps. The downloadable publication bundle is archived on Zenodo. Journal publication is not asserted here.
-
-The original verifier and supplementary regressions remain unchanged. The top-level `certxiv.json` explicitly declares the two dependency-free Python replays and their time limits. It does not declare Lean verification for the complete manuscript.

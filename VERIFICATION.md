@@ -1,5 +1,11 @@
 # Independent finite verification — arithmetic flag control
 
+## Version 2
+
+See the [revision notes](REVISION.md) and [replay instructions](README.md). The two original scripts are unchanged from [v1](https://github.com/kummahiih/arithmetic-flag-control-verification/tree/589f36d36252afd15ab5a7e6391fae0ac1ea00bc). The [third check](verify_cubic_v2.py) verifies minimum index 24 and 12 distinct minimizers for the rank-four coordinate flag. The [recorded output](verification-output.txt) covers all three checks.
+
+## Historical v1 record
+
 [Working manuscript](https://github.com/kummahiih/python-lattice-filtration-equations/blob/a497aac3b557363cc52b976ebc0c3658be7e4fcc/paper/arithmetic-flag-control-draft.md) · [Verifier source](verify_arithmetic_flag_control.py) · [Research roadmap](https://github.com/kummahiih/python-lattice-filtration-equations/blob/a497aac3b557363cc52b976ebc0c3658be7e4fcc/doc/arithmetic-flag-control-roadmap.md)
 
 Run from the repository root, without installing the research library or any third-party package:
