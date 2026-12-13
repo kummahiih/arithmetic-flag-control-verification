@@ -6,6 +6,12 @@ The author supplied the [Zenodo v2 record](https://zenodo.org/records/25158318) 
 
 See the [revision notes](REVISION.md) and [replay instructions](README.md). The two original scripts are unchanged from [v1](https://github.com/kummahiih/arithmetic-flag-control-verification/tree/589f36d36252afd15ab5a7e6391fae0ac1ea00bc). The [third check](verify_cubic_v2.py) verifies minimum index 24 and 12 distinct minimizers for the rank-four coordinate flag. The [recorded output](verification-output.txt) covers all three checks.
 
+### External verification of v2
+
+The [certXiv article](https://certxiv.org/abs/certxiv:2612.00067/arithmetic-control-of-canonical-filtrations-in-lattice-agreement-domains) records two TCB-2 replays on 13 December 2026 at [`ba35705b50e31ff6139069ee51ff5aaee38122d1`](https://github.com/kummahiih/arithmetic-flag-control-verification/commit/ba35705b50e31ff6139069ee51ff5aaee38122d1). This merge commit and the archive snapshot `0bce6c846559224ba9ab107fb7efaadcad677882` share Git tree `5a433a0f876e3c2786241d29f506c1c401848c64`.
+
+The two [replay reports](README.md) cover 24 repository files with SHA-256 Merkle root `2d95b99d767ffd72b69b88fd05a81ee1eb92f308153348b8b819346cf3832d9d`. The PDF and ZIP each have their own file checksum. The certXiv bibliography audit resolved all 13 records, comprising the 11 cited works and two inline links to the earlier publication.
+
 ## Historical v1 record
 
 The research repository is [kummahiih/python-lattice-filtration-equations](https://github.com/kummahiih/python-lattice-filtration-equations).
