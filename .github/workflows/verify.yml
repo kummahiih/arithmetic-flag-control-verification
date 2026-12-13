@@ -18,6 +18,10 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Check integrity
         run: sha256sum -c SHA256SUMS
+      - name: Confirm manuscript source correspondence
+        run: |
+          python -B paper/render_manuscript.py paper/arithmetic-flag-control-draft.md "$RUNNER_TEMP/arithmetic-flag-control.tex"
+          cmp paper/arithmetic-flag-control.tex "$RUNNER_TEMP/arithmetic-flag-control.tex"
       - name: Replay accepted finite verifier
         shell: bash
         run: |

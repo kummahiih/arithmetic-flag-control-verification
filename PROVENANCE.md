@@ -16,3 +16,7 @@ Upstream [PR #258](https://github.com/kummahiih/python-lattice-filtration-equati
 The file verification-output.txt is the recorded upstream output, not a claim that a new run has already passed in this repository. Companion-specific CI results are available under Actions. The additional review regressions are new code and do not alter the accepted script.
 
 This snapshot is a reproducibility anchor, not a claim that no newer research or formalization exists. No release, DOI or external submission has been created. The final paper artifacts and their hashes must be pinned in a later approved commit.
+
+## Editorial candidate, 13 December 2026
+
+The corrected manuscript and LaTeX source are pinned to research commit `605ac16a22ec989e109cb3f214c3eb354cb14c8c` ([PR #263](https://github.com/kummahiih/python-lattice-filtration-equations/pull/263)). The companion carries the identical source blobs. The two verifier scripts and upstream recorded output are unchanged. GitHub Actions checks the source correspondence and replays both scripts. No publication or DOI is asserted.
