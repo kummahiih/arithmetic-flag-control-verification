@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the v2 verification software by its commit. The preferred manuscript citation below identifies the v1 archive."
+message: "Cite the software by its exact commit. The preferred citation below is for version 2 of the arithmetic flag control paper."
 version: "2"
 title: "Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains — verification companion"
 type: software
@@ -21,5 +21,5 @@ preferred-citation:
     - family-names: Rikula
       given-names: Pauli
   year: 2026
-  doi: "10.5281/zenodo.25157487"
-  url: "https://doi.org/10.5281/zenodo.25157487"
+  doi: "10.5281/zenodo.25158318"
+  url: "https://doi.org/10.5281/zenodo.25158318"
