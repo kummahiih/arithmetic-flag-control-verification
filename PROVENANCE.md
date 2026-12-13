@@ -15,12 +15,16 @@ Upstream [PR #258](https://github.com/kummahiih/python-lattice-filtration-equati
 
 The file verification-output.txt is the recorded upstream output, not a claim that a new run has already passed in this repository. Companion-specific CI results are available under Actions. The additional review regressions are new code and do not alter the accepted script.
 
-This snapshot is a reproducibility anchor, not a claim that no newer research or formalization exists. No release, DOI or external submission has been created. The final paper artifacts and their hashes must be pinned in a later approved commit.
+This snapshot is a reproducibility anchor, not a claim that no newer research or formalization exists. At the time of this original snapshot no release, DOI or external submission had been created. See the later archive entry below.
 
 ## Editorial candidate, 13 December 2026
 
-The corrected manuscript and LaTeX source are pinned to research commit `605ac16a22ec989e109cb3f214c3eb354cb14c8c` ([PR #263](https://github.com/kummahiih/python-lattice-filtration-equations/pull/263)). The companion carries the identical source blobs. The two verifier scripts and upstream recorded output are unchanged. GitHub Actions checks the source correspondence and replays both scripts. No publication or DOI is asserted.
+The corrected manuscript and LaTeX source are pinned to research commit `605ac16a22ec989e109cb3f214c3eb354cb14c8c` ([PR #263](https://github.com/kummahiih/python-lattice-filtration-equations/pull/263)). The companion carries the identical source blobs. The two verifier scripts and upstream recorded output are unchanged. GitHub Actions checks the source correspondence and replays both scripts. At that editorial stage no publication or DOI was asserted.
 
 ## certXiv reference correction, 13 December 2026
 
 The submission checker selected the containing book title for reference 6 instead of the chapter title. The revised Markdown and LaTeX emphasize the chapter title, preserving its DOI and arXiv identifier. The matching manuscript and separate BibTeX source are pinned to research commit `9db54e65410e2de24e2784f7fa8f580432d3d600` ([PR #264](https://github.com/kummahiih/python-lattice-filtration-equations/pull/264)). The mathematical body, renderer and verification scripts are unchanged. The updated PDF is built separately from the corrected source. This does not assert journal acceptance or successful certXiv parsing.
+
+## Zenodo archive, 13 December 2026
+
+The author supplied the archive DOI [10.5281/zenodo.25157487](https://doi.org/10.5281/zenodo.25157487) ([record 25157487](https://zenodo.org/records/25157487)). The corrected manuscript sources are pinned by the [research merge](https://github.com/kummahiih/python-lattice-filtration-equations/commit/164d84bdbe77b1b7578608d7159b17b1a3485d12) and [companion merge](https://github.com/kummahiih/arithmetic-flag-control-verification/commit/fcdd1236024bb152c2c1e2cd69b313e18109c92e). All Lean and Python jobs on [research PR #264](https://github.com/kummahiih/python-lattice-filtration-equations/actions/runs/49122613609) and both Python jobs on [companion PR #2](https://github.com/kummahiih/arithmetic-flag-control-verification/actions/runs/49122693021) passed. This is an archive link, not an assertion of journal acceptance or external replay success.

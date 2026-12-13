@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this verification companion by its exact commit. The manuscript is under review and is not yet a published paper."
+message: "Please cite this verification companion by its exact commit and the archived manuscript using its Zenodo DOI."
 title: "Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains — verification companion"
 type: software
 authors:
@@ -13,3 +13,12 @@ keywords:
   - semistability
   - arithmetic restrictions
   - reproducibility
+preferred-citation:
+  type: article
+  title: "Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains"
+  authors:
+    - family-names: Rikula
+      given-names: Pauli
+  year: 2026
+  doi: "10.5281/zenodo.25157487"
+  url: "https://doi.org/10.5281/zenodo.25157487"

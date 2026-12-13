@@ -2,7 +2,11 @@
 
 **Pauli Rikula — independent researcher**
 
-Dependency-free computational companion to the working manuscript *Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains*. This repository is in prepublication review. It does not designate a published version, DOI, priority claim, or independent referee acceptance.
+Dependency-free computational companion to *[Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains](https://doi.org/10.5281/zenodo.25157487)*.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157487.svg)](https://doi.org/10.5281/zenodo.25157487)
+
+[Zenodo manuscript and reproducibility archive](https://zenodo.org/records/25157487). The archive DOI does not establish journal acceptance, priority, or independent referee endorsement.
 
 ## Reproduce the checks
 
@@ -43,6 +47,6 @@ The main theorem concerns lattice theory independently of category equations. It
 - [Proofreading regression scope](REVIEW.md)
 - [Research library](https://github.com/kummahiih/python-lattice-filtration-equations)
 
-The scripts check fixed finite examples. They do not prove the unbounded theorem, establish priority, verify the entire research implementation, or provide an end-to-end Lean proof. The public companion includes the corrected Markdown, exact LaTeX source, renderer and editorial revision log. The PDF and publication ZIP are prepared separately; see [paper build instructions](paper/README.md). The top-level `certxiv.json` declares both dependency-free Python replays for certXiv.
+The scripts check fixed finite examples. They do not prove the unbounded theorem, establish priority, verify the entire research implementation, or provide an end-to-end Lean proof. The public companion includes the corrected Markdown, exact LaTeX source, renderer and editorial revision log. The PDF and publication ZIP are archived on Zenodo; see [paper build instructions](paper/README.md). The top-level `certxiv.json` declares both dependency-free Python replays for certXiv.
 
 The copied verifier retains its upstream MIT license. AI assistance in mathematical exploration, writing and programming is acknowledged.
