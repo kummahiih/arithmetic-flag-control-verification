@@ -2,6 +2,8 @@
 
 ## Version 2
 
+The author supplied the [Zenodo v2 record](https://zenodo.org/records/25158318) and [DOI 10.5281/zenodo.25158318](https://doi.org/10.5281/zenodo.25158318). The [verification snapshot](https://github.com/kummahiih/arithmetic-flag-control-verification/tree/0bce6c846559224ba9ab107fb7efaadcad677882) predates the DOI assignment. Use that commit to compare the original files. The repository citation and README were updated after the archive was prepared.
+
 See the [revision notes](REVISION.md) and [replay instructions](README.md). The two original scripts are unchanged from [v1](https://github.com/kummahiih/arithmetic-flag-control-verification/tree/589f36d36252afd15ab5a7e6391fae0ac1ea00bc). The [third check](verify_cubic_v2.py) verifies minimum index 24 and 12 distinct minimizers for the rank-four coordinate flag. The [recorded output](verification-output.txt) covers all three checks.
 
 ## Historical v1 record
