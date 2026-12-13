@@ -1,0 +1,7 @@
+Oblique (1,2) flag: minimum 4, one minimizer
+Complete cubic flag: minimum 6, two minimizers; 36 planar direction counts
+Rank-three block: semistable counts 0,2,0,1; 56 HNF controls
+Ambient table: 211 kernel HNFs, 804 ambient HNFs; 4 and 16 minima
+Index 8: kernel realizations 8 ambient realizations 80 ambient HNFs 11811
+A2/A3/A4 strict, cube ties, rank-four middle-grade instability
+PASS — independent finite checks; no general proof or novelty claim

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this verification companion by its exact commit. The manuscript is under review and is not yet a published paper."
+title: "Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains — verification companion"
+type: software
+authors:
+  - family-names: Rikula
+    given-names: Pauli
+repository-code: "https://github.com/kummahiih/arithmetic-flag-control-verification"
+license: MIT
+keywords:
+  - Euclidean lattices
+  - canonical filtration
+  - semistability
+  - arithmetic restrictions
+  - reproducibility

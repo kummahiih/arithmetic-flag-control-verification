@@ -1,0 +1,18 @@
+# Provenance
+
+The research repository is [kummahiih/python-lattice-filtration-equations](https://github.com/kummahiih/python-lattice-filtration-equations).
+
+| Item | Identifier |
+| --- | --- |
+| Accepted manuscript/proof audit snapshot | `a497aac3b557363cc52b976ebc0c3658be7e4fcc` |
+| Manuscript Markdown Git blob | `8add15058bf3f73f815b0af426c0e8b7e247b0f2` |
+| Standalone verifier Git blob | `c160b60893334a4a6b00235d1e0ee6517ba396c1` |
+| Standalone verifier SHA-256 | `c2219b1e730d4ad8f68b7e17eeda7c3e745e7367467ec6193a15d1ca421cbb9b` |
+| Accepted verifier PR head | `b9bdd14888124af0e2df2f14378867d9087984ba` |
+| Verifier merge | `26c741f51cb68f7a8c47b8dbef584e930edfe3e3` |
+
+Upstream [PR #258](https://github.com/kummahiih/python-lattice-filtration-equations/pull/258) passed Python 3.10, Python 3.12 and Lean in [run 48664795741](https://github.com/kummahiih/python-lattice-filtration-equations/actions/runs/48664795741). The proof/reference audit [PR #259](https://github.com/kummahiih/python-lattice-filtration-equations/pull/259) passed all three jobs in [run 48666458620](https://github.com/kummahiih/python-lattice-filtration-equations/actions/runs/48666458620). The original verifier also passed the recorded local Python 3.13.5 execution on 11 December 2026.
+
+The file verification-output.txt is the recorded upstream output, not a claim that a new run has already passed in this repository. Companion-specific CI results are available under Actions. The additional review regressions are new code and do not alter the accepted script.
+
+This snapshot is a reproducibility anchor, not a claim that no newer research or formalization exists. No release, DOI or external submission has been created. The final paper artifacts and their hashes must be pinned in a later approved commit.
