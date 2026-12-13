@@ -1,0 +1,12 @@
+{
+  "checks": [
+    {
+      "run": "verify_arithmetic_flag_control.py",
+      "timeout_seconds": 300
+    },
+    {
+      "run": "verify_review_regressions.py",
+      "timeout_seconds": 60
+    }
+  ]
+}

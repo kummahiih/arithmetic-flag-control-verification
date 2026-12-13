@@ -43,6 +43,6 @@ The main theorem concerns lattice theory independently of category equations. It
 - [Proofreading regression scope](REVIEW.md)
 - [Research library](https://github.com/kummahiih/python-lattice-filtration-equations)
 
-The scripts check fixed finite examples. They do not prove the unbounded theorem, establish priority, verify the entire research implementation, or provide an end-to-end Lean proof. The public companion currently contains verification code and documentation; the corrected LaTeX/PDF and publication archive will be added only after the author's review.
+The scripts check fixed finite examples. They do not prove the unbounded theorem, establish priority, verify the entire research implementation, or provide an end-to-end Lean proof. The public companion includes the corrected Markdown, exact LaTeX source, renderer and editorial revision log. The PDF and publication ZIP are prepared separately; see [paper build instructions](paper/README.md). The top-level `certxiv.json` declares both dependency-free Python replays for certXiv.
 
 The copied verifier retains its upstream MIT license. AI assistance in mathematical exploration, writing and programming is acknowledged.
