@@ -4,9 +4,10 @@
 
 - [Corrected Markdown](arithmetic-flag-control-draft.md)
 - [LaTeX source](arithmetic-flag-control.tex)
+- [BibTeX references](arithmetic-flag-control-references.bib)
 - [Deterministic Markdown-to-LaTeX renderer](render_manuscript.py)
 - [Editorial revision log](arithmetic-flag-control-editorial-review.md)
-- [Matching research repository source at 605ac16a22ec989e109cb3f214c3eb354cb14c8c](https://github.com/kummahiih/python-lattice-filtration-equations/tree/605ac16a22ec989e109cb3f214c3eb354cb14c8c/paper)
+- [Matching research repository source at 9db54e65410e2de24e2784f7fa8f580432d3d600](https://github.com/kummahiih/python-lattice-filtration-equations/tree/9db54e65410e2de24e2784f7fa8f580432d3d600/paper)
 - [Original proof and reference audit](https://github.com/kummahiih/python-lattice-filtration-equations/blob/a497aac3b557363cc52b976ebc0c3658be7e4fcc/paper/arithmetic-flag-control-proof-audit.md)
 - [Literature audit](https://github.com/kummahiih/python-lattice-filtration-equations/blob/a497aac3b557363cc52b976ebc0c3658be7e4fcc/paper/arithmetic-flag-control-literature.md)
 
