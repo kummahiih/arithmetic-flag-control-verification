@@ -2,9 +2,11 @@
 
 Pauli Rikula · Independent researcher · Version 2 · 13 December 2026
 
-[Zenodo v2 · DOI 10.5281/zenodo.25158318](https://doi.org/10.5281/zenodo.25158318) · [Version 2 record](https://zenodo.org/records/25158318)
+[Zenodo v2 · DOI 10.5281/zenodo.25158318](https://doi.org/10.5281/zenodo.25158318) · [certXiv v2](https://certxiv.org/abs/certxiv:2612.00067) · [Version 2 record](https://zenodo.org/records/25158318)
 
 This archive contains the manuscript, its LaTeX source, a single BibTeX database and three finite verification scripts. The first release is archived on [Zenodo](https://doi.org/10.5281/zenodo.25157487) and [certXiv](https://certxiv.org/abs/certxiv:2612.00067v1). These identifiers refer to v1.
+
+The certXiv publication notice lists TCB-2 as the declared tier for version 2. See the [public article](https://certxiv.org/abs/certxiv:2612.00067) for the tier supported by sandbox replay and the latest review.
 
 ## Reproduce the checks
 
