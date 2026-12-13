@@ -17,16 +17,10 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Check integrity
-        run: sha256sum -c SHA256SUMS
-      - name: Confirm manuscript source correspondence
+        run: sha256sum -c SHA256SUMS REPOSITORY-SHA256SUMS
+      - name: Confirm archived v1 manuscript source correspondence
         run: |
           python -B paper/render_manuscript.py paper/arithmetic-flag-control-draft.md "$RUNNER_TEMP/arithmetic-flag-control.tex"
           cmp paper/arithmetic-flag-control.tex "$RUNNER_TEMP/arithmetic-flag-control.tex"
-      - name: Replay accepted finite verifier
-        shell: bash
-        run: |
-          set -o pipefail
-          python -B verify_arithmetic_flag_control.py | tee "$RUNNER_TEMP/actual-output.txt"
-          diff -u verification-output.txt "$RUNNER_TEMP/actual-output.txt"
-      - name: Supplementary review controls
-        run: python -B verify_review_regressions.py
+      - name: Check v2 bibliography and compare all three verifier outputs
+        run: python -B check_bundle.py

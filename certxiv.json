@@ -7,6 +7,10 @@
     {
       "run": "verify_review_regressions.py",
       "timeout_seconds": 60
+    },
+    {
+      "run": "verify_cubic_v2.py",
+      "timeout_seconds": 60
     }
   ]
 }

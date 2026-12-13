@@ -1,52 +1,42 @@
-# Arithmetic control of canonical filtrations — verification companion
+# Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains
 
-**Pauli Rikula — independent researcher**
+Pauli Rikula · Independent researcher · Version 2 · 13 December 2026
 
-Dependency-free computational companion to *[Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains](https://doi.org/10.5281/zenodo.25157487)*.
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157487.svg)](https://doi.org/10.5281/zenodo.25157487)
-
-[Zenodo manuscript and reproducibility archive](https://zenodo.org/records/25157487). The archive DOI does not establish journal acceptance, priority, or independent referee endorsement.
+This archive contains the manuscript, its LaTeX source, a single BibTeX database and three finite verification scripts. The first release is archived on [Zenodo](https://doi.org/10.5281/zenodo.25157487) and [certXiv](https://certxiv.org/abs/certxiv:2612.00067v1). These identifiers refer to v1.
 
 ## Reproduce the checks
 
-Python 3.10 or later; no installation of the research library, category-equations package, Lean, or third-party Python packages is required.
+Extract all files together. Use Python 3.10 or later in this directory. The scripts use the standard library and require no network access. The third script imports the first one.
 
 ```sh
-git clone https://github.com/kummahiih/arithmetic-flag-control-verification.git
-cd arithmetic-flag-control-verification
 python -B verify_arithmetic_flag_control.py
 python -B verify_review_regressions.py
+python -B verify_cubic_v2.py
 ```
 
-On systems with sha256sum, first run `sha256sum -c SHA256SUMS`. GitHub Actions checks source integrity, runs both scripts, and compares the primary verifier's output with the recorded output on Python 3.10 and 3.12. See [Actions](https://github.com/kummahiih/arithmetic-flag-control-verification/actions) for this repository's actual run status.
+Compare their output in that order with verification-output.txt. The file certxiv.json lists the three checks. For an automated comparison, integrity check and citation audit run
 
-## What is checked
+```sh
+python -B check_bundle.py
+```
 
-| Target | Finite control |
-| --- | --- |
-| Planar directions | 36 exact divisor-count comparisons |
-| Complete and partial flags | Cubic complete-flag minimum and oblique line-plane minimum |
-| Semistability | All 56 rank-three HNFs at indices 1–4; direct exterior and dual-line comparisons |
-| Agreement domains | 1606 kernel and 12615 ambient HNFs at the listed indices; individual lift families |
-| Congruence witness | All 32 parity classes; equality on actual generators |
-| Strict stability | Root lattices A2, A3, A4; explicit index-189 witness; cube ties |
-| Middle-rank instability | All proper grades of a rank-four example |
-| Review regressions | Dual coordinate inequality, explicit planar short vectors, rank normalization and strict equality boundary |
+The manuscript maps each example to a function in Section 9.2. The checks cover finite instances. The separate rank-eight research optimizer and Lean project are outside this archive.
 
-The primary script is copied **without modification** from the accepted research implementation. The supplementary review script is separate so that the original evidence and its hash remain intact.
+## Rebuild the paper
 
-The main theorem concerns lattice theory independently of category equations. Its agreement-domain application uses the same arithmetic optimization to restrict the common domain of exact transformations.
+The source is arithmetic-flag-control-v2.tex. Use a TeX Live installation with pdfLaTeX, BibTeX, Latin Modern and the packages in the preamble. Keep references-v2.bib in the same directory.
 
-## Manuscript and provenance
+```sh
+pdflatex -halt-on-error arithmetic-flag-control-v2.tex
+bibtex arithmetic-flag-control-v2
+pdflatex -halt-on-error arithmetic-flag-control-v2.tex
+pdflatex -halt-on-error arithmetic-flag-control-v2.tex
+```
 
-- [Manuscript status and pinned source](paper/README.md)
-- [Provenance and accepted CI](PROVENANCE.md)
-- [Recorded upstream verifier output](verification-output.txt)
-- [Original finite verification record](VERIFICATION.md)
-- [Proofreading regression scope](REVIEW.md)
-- [Research library](https://github.com/kummahiih/python-lattice-filtration-equations)
+The generated bibliography is a build product. The source database contains 11 works and all are cited. SHA256SUMS covers the supplied files except itself. Check the original files before rebuilding because timestamps, fonts and TeX versions can change the PDF bytes.
 
-The scripts check fixed finite examples. They do not prove the unbounded theorem, establish priority, verify the entire research implementation, or provide an end-to-end Lean proof. The public companion includes the corrected Markdown, exact LaTeX source, renderer and editorial revision log. The PDF and publication ZIP are archived on Zenodo; see [paper build instructions](paper/README.md). The top-level `certxiv.json` declares both dependency-free Python replays for certXiv.
+## Origin
 
-The copied verifier retains its upstream MIT license. AI assistance in mathematical exploration, writing and programming is acknowledged.
+The v2 source revises the corrected research manuscript at [ece176724542](https://github.com/kummahiih/python-lattice-filtration-equations/commit/ece176724542d523101a3f6b6551234ebc4e93b7). The LaTeX in this bundle is the version 2 source. The earlier Markdown renderer generates an earlier edition.
+
+The original verifier and supplementary checks are unchanged from [companion commit 589f36d36252](https://github.com/kummahiih/arithmetic-flag-control-verification/tree/589f36d36252afd15ab5a7e6391fae0ac1ea00bc). The cubic check and bundle checker are additions in this archive. The included LICENSE is the companion software license. See REVISION.md for the changes and evidence limits.

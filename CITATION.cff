@@ -1,5 +1,6 @@
 cff-version: 1.2.0
-message: "Please cite this verification companion by its exact commit and the archived manuscript using its Zenodo DOI."
+message: "Cite the v2 verification software by its commit. The preferred manuscript citation below identifies the v1 archive."
+version: "2"
 title: "Arithmetic Control of Canonical Filtrations in Lattice Agreement Domains — verification companion"
 type: software
 authors:
